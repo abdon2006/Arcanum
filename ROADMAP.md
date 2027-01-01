@@ -1,7 +1,7 @@
 # Software Engineering & System Design — Roadmap v2
 
 > النسخة المعتمدة (v2 + تصحيحات ما بعد التقييم).
-> **البداية:** 1 فبراير 2027 · **الريبو:** softwareEngineer-Roadmap · **Trello:** softwareEngineer Roadmap
+> **البداية:** 1 فبراير 2027 · **الريبو:** Arcanum · **Trello:** Arcanum · **المشروع:** Arcanum 1
 
 ## القواعد العامة (تنطبق على كل Checkpoint)
 
@@ -11,7 +11,7 @@
    - كتبت README فيه الـ trade-offs اللي اخترتها وليه اخترتها (مش وصف بس).
    - قدرت تشرحه لحد (أو تسجل نفسك) في 5 دقايق من غير تلعثم.
 2. **قاعدة التثبيت (spaced repetition):** قبل ما تقفل أي Checkpoint، جاوب كتابةً على **3 أسئلة من أقدم Checkpoints** اللي خلصتها (مش اللي قبلها مباشرة).
-3. **من Checkpoint 4 لحد Checkpoint 9: مشروع واحد بيكبر** — مش مشاريع منفصلة. اسمه `battle-backend`، بيبدأ toy وبيتحول production-grade مع كل Checkpoint.
+3. **من Checkpoint 4 لحد Checkpoint 9: مشروع واحد بيكبر** — مش مشاريع منفصلة. اسمه `Arcanum 1`، بيبدأ toy وبيتحول production-grade مع كل Checkpoint.
 4. **مراجعة دورية:** كل أسبوعين، ارجع شوف آخر 2 Checkpoint خلصتهم وقيّم نفسك: لسه فاهمهم ولا محتاجين مراجعة؟
 5. **إجمالي الوقت التقديري:** ~190–230 ساعة صافي + ~20% هامش أمان ≈ **230–275 ساعة** إجمالي (إجمالي تراكمي، مش التزام أسبوعي ثابت).
 
@@ -90,7 +90,7 @@
 
 ---
 
-## Checkpoint 4: Backend من الصفر (بداية `battle-backend`)
+## Checkpoint 4: Backend من الصفر (بداية `Arcanum 1`)
 
 **Depth: 85% | تقدير: 30–40 ساعة**
 
@@ -103,7 +103,7 @@
 - **Transactions في الكود** (تطبيق فعلي)
 - **test واحد لكل endpoint** (عشان CI في CP7 يكون عنده حاجة يشغّلها)
 
-**المشروع:** auth + leaderboard + endpoint ضربة بسيط (idempotent) بـ Node.js/Express أو FastAPI مع Postgres مباشرة — أول commit في فولدر `battle-backend` جوه repo `softwareEngineer-Roadmap`.
+**المشروع:** auth + leaderboard + endpoint ضربة بسيط (idempotent) بـ Node.js/Express أو FastAPI مع Postgres مباشرة — أول commit في فولدر `arcanum-1` جوه repo `Arcanum`.
 
 **المصادر:** Full Stack Open (جزء الباك إند) · FastAPI official tutorial · OpenAPI spec
 
@@ -159,7 +159,7 @@
 
 **الموضوعات:** Docker (container vs VM, Dockerfile) · CI/CD (GitHub Actions) · نشر فعلي
 
-**المشروع:** `battle-backend` في Docker + GitHub Actions workflow (يشغّل الاختبارات اللي بدأت في CP4؛ ولو لسه مفيش tests يكفي lint/build/smoke) + deploy فعلي على Fly.io أو Render (رابط شغال).
+**المشروع:** `Arcanum 1` في Docker + GitHub Actions workflow (يشغّل الاختبارات اللي بدأت في CP4؛ ولو لسه مفيش tests يكفي lint/build/smoke) + deploy فعلي على Fly.io أو Render (رابط شغال).
 
 **المصادر:** Docker Get Started · GitHub Actions docs
 
@@ -175,7 +175,7 @@
 
 **الموضوعات:** Authentication vs Authorization · password hashing · **IDOR/Broken Access Control** (رقم 1 في OWASP — أقرب ثغرة ليك، نفس نوع باج RLS) · SQL injection/XSS/CSRF · rate limiting ضد brute force · secrets management · HTTPS/TLS
 
-**المشروع:** في `battle-backend`: endpoint فيه IDOR مقصود → جرّبها → صلّحها بالتحقق من الـ ownership.
+**المشروع:** في `Arcanum 1`: endpoint فيه IDOR مقصود → جرّبها → صلّحها بالتحقق من الـ ownership.
 
 **المصادر:** OWASP Top 10 · PortSwigger Web Security Academy
 
@@ -190,9 +190,9 @@
 
 **Depth: 70% | تقدير: 15–20 ساعة**
 
-**الموضوعات:** test pyramid (unit/integration/e2e) · mock vs stub · TDD أساسيات · Debugging & Profiling متقدم (على مشكلة أعقد في `battle-backend`)
+**الموضوعات:** test pyramid (unit/integration/e2e) · mock vs stub · TDD أساسيات · Debugging & Profiling متقدم (على مشكلة أعقد في `Arcanum 1`)
 
-**المشروع:** test suite معنوي لـ `battle-backend` (مش 100% coverage) + أدخل bug متعمد → طبّق منهجية الـ debugging → أصلحه + regression test.
+**المشروع:** test suite معنوي لـ `Arcanum 1` (مش 100% coverage) + أدخل bug متعمد → طبّق منهجية الـ debugging → أصلحه + regression test.
 
 **المصادر:** Martin Fowler عن test pyramid · Flutter/Dart testing docs
 

@@ -1,6 +1,6 @@
-# softwareEngineer-Roadmap
+# Arcanum
 
-رود ماب **Software Engineering & System Design (v2)** + مشروع `battle-backend`.
+رود ماب **Software Engineering & System Design (v2)** + المشروع `Arcanum 1`.
 
 - **البداية:** 1 فبراير 2027
 - الـ Roadmap الكامل: [`ROADMAP.md`](./ROADMAP.md)
@@ -8,21 +8,21 @@
 
 ## لينكات
 
-- **GitHub:** https://github.com/abdon2006/softwareEngineer-Roadmap
-- **Trello (roadmap):** https://trello.com/b/cKC7W3Jo/softwareengineer-roadmap
-- **Trello (project):** https://trello.com/b/wEm4QPNv/battle-backend-المشروع
+- **GitHub:** https://github.com/abdon2006/Arcanum
+- **Trello (roadmap):** https://trello.com/b/cKC7W3Jo
+- **Trello (project):** https://trello.com/b/wEm4QPNv
 
 ## هيكل الريبو
 
 ```
-softwareEngineer-Roadmap/
+Arcanum/
 ├── ROADMAP.md              # الرود ماب v2 المعتمد (CP0 → CP9)
 ├── README.md
 ├── trello/blueprint.json   # مخطط مساحة Trello (المصدر اللي بتتبني منه)
-└── battle-backend/         # المشروع الموحّد (CP4 → CP9) — يتضاف لما نبدأ CP4
+└── arcanum-1/              # المشروع الموحّد (CP4 → CP9) — يتضاف لما نبدأ CP4
 ```
 
-## المشروع الموحّد: `battle-backend` (CP4 → CP9)
+## المشروع الموحّد: `Arcanum 1` (CP4 → CP9)
 
 - الفكرة: نبدأ toy backend (auth + leaderboard + ضربة idempotent) في CP4، وبيكبر لحد production-grade في CP9 (Docker + CI + deploy + security + tests).
 

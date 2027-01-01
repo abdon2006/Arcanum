@@ -2,8 +2,8 @@
   "boards": [
     {
       "key": "roadmap",
-      "name": "softwareEngineer Roadmap",
-      "desc": "الرود ماب المعتمد (v2) — Software Engineering & System Design. البداية: 1 فبراير 2027. 10 Checkpoints (0 → 9). القواعد: DoD موحّد · spaced repetition من أقدم Checkpoints · مشروع واحد battle-backend من CP4 لـ CP9 · مراجعة كل أسبوعين · ~190–230 ساعة صافي (+20% هامش ≈ 230–275).",
+      "name": "Arcanum",
+      "desc": "الرود ماب المعتمد (v2) — Software Engineering & System Design. البداية: 1 فبراير 2027. 10 Checkpoints (0 → 9). القواعد: DoD موحّد · spaced repetition من أقدم Checkpoints · مشروع واحد Arcanum 1 من CP4 لـ CP9 · مراجعة كل أسبوعين · ~190–230 ساعة صافي (+20% هامش ≈ 230–275).",
       "lists": [
         "📌 القواعد",
         "Backlog",
@@ -56,7 +56,7 @@
           "name": "📌 القواعد العامة الخمسة",
           "list": "📌 القواعد",
           "labels": [],
-          "desc": "**البداية: 1 فبراير 2027**\n\n1) DoD: أسئلة الـ Checkpoint من غير مصدر · الكود شغال · README فيه trade-offs · شرح 5 دقايق.\n2) تثبيت: جاوب كتابةً على 3 أسئلة من أقدم Checkpoints خلّصتها (مش اللي قبلها مباشرة).\n3) CP4→CP9 مشروع واحد: battle-backend (جوه repo softwareEngineer-Roadmap).\n4) مراجعة كل أسبوعين لآخر Checkpointين.\n5) الوقت: ~190–230 ساعة صافي + ~20% هامش ≈ 230–275 ساعة تراكمية.",
+          "desc": "**البداية: 1 فبراير 2027**\n\n1) DoD: أسئلة الـ Checkpoint من غير مصدر · الكود شغال · README فيه trade-offs · شرح 5 دقايق.\n2) تثبيت: جاوب كتابةً على 3 أسئلة من أقدم Checkpoints خلّصتها (مش اللي قبلها مباشرة).\n3) CP4→CP9 مشروع واحد: Arcanum 1 (جوه repo Arcanum).\n4) مراجعة كل أسبوعين لآخر Checkpointين.\n5) الوقت: ~190–230 ساعة صافي + ~20% هامش ≈ 230–275 ساعة تراكمية.",
           "checklists": []
         },
         {
@@ -258,12 +258,12 @@
         },
         {
           "key": "cp4",
-          "name": "CP4 · Backend من الصفر — بداية battle-backend (85% · 30–40h)",
+          "name": "CP4 · Backend من الصفر — بداية Arcanum 1 (85% · 30–40h)",
           "list": "Backlog",
           "labels": [
             "backend"
           ],
-          "desc": "**المصادر:** Full Stack Open (backend) · FastAPI tutorial · OpenAPI spec\n**المشروع:** auth + leaderboard + endpoint ضربة (idempotent) بـ Node/Express أو FastAPI مع Postgres مباشرة — أول commit في فولدر battle-backend جوه repo softwareEngineer-Roadmap.\n**Security hygiene من هنا:** parameterized queries، validation، ممنوع secrets في الكود، test واحد لكل endpoint.",
+          "desc": "**المصادر:** Full Stack Open (backend) · FastAPI tutorial · OpenAPI spec\n**المشروع:** auth + leaderboard + endpoint ضربة (idempotent) بـ Node/Express أو FastAPI مع Postgres مباشرة — أول commit في فولدر arcanum-1 جوه repo Arcanum.\n**Security hygiene من هنا:** parameterized queries، validation، ممنوع secrets في الكود، test واحد لكل endpoint.",
           "checklists": [
             {
               "name": "الموضوعات",
@@ -277,7 +277,7 @@
               ]
             },
             {
-              "name": "المشروع (battle-backend)",
+              "name": "المشروع (Arcanum 1)",
               "items": [
                 "git init + README + .gitignore",
                 "Auth: register/login + hashing",
@@ -422,7 +422,7 @@
           "labels": [
             "devops"
           ],
-          "desc": "**المصادر:** Docker Get Started · GitHub Actions docs\n**المشروع:** battle-backend في Docker + GitHub Actions (اختبارات CP4 أو lint/build/smoke) + deploy فعلي على Fly.io أو Render (رابط شغال).",
+          "desc": "**المصادر:** Docker Get Started · GitHub Actions docs\n**المشروع:** Arcanum 1 في Docker + GitHub Actions (اختبارات CP4 أو lint/build/smoke) + deploy فعلي على Fly.io أو Render (رابط شغال).",
           "checklists": [
             {
               "name": "الموضوعات",
@@ -467,7 +467,7 @@
           "labels": [
             "security"
           ],
-          "desc": "**المصادر:** OWASP Top 10 · PortSwigger Web Security Academy\n**المشروع:** في battle-backend: endpoint فيه IDOR مقصود → جرّبها → صلّحها بالتحقق من الـ ownership.",
+          "desc": "**المصادر:** OWASP Top 10 · PortSwigger Web Security Academy\n**المشروع:** في Arcanum 1: endpoint فيه IDOR مقصود → جرّبها → صلّحها بالتحقق من الـ ownership.",
           "checklists": [
             {
               "name": "الموضوعات",
@@ -484,7 +484,7 @@
             {
               "name": "المشروع",
               "items": [
-                "اعمل IDOR مقصود في battle-backend",
+                "اعمل IDOR مقصود في Arcanum 1",
                 "استغلها بنفسك (يوصل لداتا يوزر تاني)",
                 "صلّحها بownership check + test"
               ]
@@ -516,7 +516,7 @@
           "labels": [
             "testing"
           ],
-          "desc": "**المصادر:** Martin Fowler — test pyramid · Flutter/Dart testing docs\n**المشروع:** test suite معنوي لـ battle-backend (مش 100% coverage) + bug متعمد → منهجية debugging → إصلاح + regression test.",
+          "desc": "**المصادر:** Martin Fowler — test pyramid · Flutter/Dart testing docs\n**المشروع:** test suite معنوي لـ Arcanum 1 (مش 100% coverage) + bug متعمد → منهجية debugging → إصلاح + regression test.",
           "checklists": [
             {
               "name": "الموضوعات",
@@ -530,7 +530,7 @@
             {
               "name": "المشروع",
               "items": [
-                "test suite معنوي لـ battle-backend",
+                "test suite معنوي لـ Arcanum 1",
                 "أدخل bug متعمد",
                 "طبّق منهجية الـ debugging + سجّل الخطوات",
                 "أصلح + regression test"
@@ -560,7 +560,7 @@
     },
     {
       "key": "project",
-      "name": "battle-backend · المشروع",
+      "name": "Arcanum 1",
       "desc": "المشروع الواحد اللي بيكبر من CP4 لـ CP9: auth + leaderboard + ضربة idempotent → Docker + CI + deploy → security → tests.",
       "lists": [
         "Backlog",
@@ -599,7 +599,7 @@
           "labels": [
             "setup"
           ],
-          "desc": "المجلد: ~/battle-backend — يتم ربطه بـ GitHub repo بعدين.",
+          "desc": "المجلد: ~/Arcanum 1 — يتم ربطه بـ GitHub repo بعدين.",
           "checklists": []
         },
         {
@@ -670,7 +670,7 @@
           "labels": [
             "backend"
           ],
-          "desc": "في Quill أو في battle-backend — مع README بالـ trade-offs.",
+          "desc": "في Quill أو في Arcanum 1 — مع README بالـ trade-offs.",
           "checklists": []
         },
         {
