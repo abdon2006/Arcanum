@@ -5,7 +5,12 @@
 - **البداية:** 1 فبراير 2027
 - الـ Roadmap الكامل: [`ROADMAP.md`](./ROADMAP.md)
 - مخطط مساحة Trello: [`trello/blueprint.json`](./trello/blueprint.json)
-- مساحة Trello: board **softwareEngineer Roadmap** + board **battle-backend · المشروع**
+
+## لينكات
+
+- **GitHub:** https://github.com/abdon2006/softwareEngineer-Roadmap
+- **Trello (roadmap):** https://trello.com/b/cKC7W3Jo/softwareengineer-roadmap
+- **Trello (project):** https://trello.com/b/wEm4QPNv/battle-backend-المشروع
 
 ## هيكل الريبو
 
