@@ -4,6 +4,7 @@
 
 - **البداية:** 1 فبراير 2027
 - الـ Roadmap الكامل: [`ROADMAP.md`](./ROADMAP.md)
+- الخريطة الذهنية للرحلة: [`MENTAL-MAP.md`](./MENTAL-MAP.md)
 - مخطط مساحة Trello: [`trello/blueprint.json`](./trello/blueprint.json)
 
 ## لينكات
