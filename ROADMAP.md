@@ -1,6 +1,7 @@
 # Software Engineering & System Design — Roadmap v2
 
 > النسخة المعتمدة (v2 + تصحيحات ما بعد التقييم).
+> **البداية:** 1 فبراير 2027 · **الريبو:** softwareEngineer-Roadmap · **Trello:** softwareEngineer Roadmap
 
 ## القواعد العامة (تنطبق على كل Checkpoint)
 
@@ -102,7 +103,7 @@
 - **Transactions في الكود** (تطبيق فعلي)
 - **test واحد لكل endpoint** (عشان CI في CP7 يكون عنده حاجة يشغّلها)
 
-**المشروع:** auth + leaderboard + endpoint ضربة بسيط (idempotent) بـ Node.js/Express أو FastAPI مع Postgres مباشرة — أول commit في repo `battle-backend`.
+**المشروع:** auth + leaderboard + endpoint ضربة بسيط (idempotent) بـ Node.js/Express أو FastAPI مع Postgres مباشرة — أول commit في فولدر `battle-backend` جوه repo `softwareEngineer-Roadmap`.
 
 **المصادر:** Full Stack Open (جزء الباك إند) · FastAPI official tutorial · OpenAPI spec
 
@@ -158,7 +159,7 @@
 
 **الموضوعات:** Docker (container vs VM, Dockerfile) · CI/CD (GitHub Actions) · نشر فعلي
 
-**المشروع:** `battle-backend` في Docker + GitHub Actions workflow (يشغّل الاختبارات اللي بدأت في CP4؛ ولو لسه مفيش tests يكفي lint/build/smoke) + deploy فعلي على VPS/Fly/Render.
+**المشروع:** `battle-backend` في Docker + GitHub Actions workflow (يشغّل الاختبارات اللي بدأت في CP4؛ ولو لسه مفيش tests يكفي lint/build/smoke) + deploy فعلي على Fly.io أو Render (رابط شغال).
 
 **المصادر:** Docker Get Started · GitHub Actions docs
 
@@ -214,5 +215,5 @@
 1. إجمالي الساعات = 190–230 صافي + ~20% هامش ≈ 230–275.
 2. CP4: test واحد لكل endpoint (عشان CI في CP7).
 3. CP4: endpoint ضربة idempotent ضمن المشروع (عشان يطابق سؤال idempotency).
-4. CP7: deploy فعلي على VPS/Fly/Render.
+4. CP7: deploy فعلي على Fly.io أو Render.
 5. قاعدة التثبيت: من أقدم الـ Checkpoints (مش اللي قبلها مباشرة).

@@ -2,19 +2,53 @@
   "boards": [
     {
       "key": "roadmap",
-      "name": "Software Engineering & System Design · Roadmap v2",
-      "desc": "الرود ماب المعتمد (v2). 10 Checkpoints (0 → 9). القواعد: DoD موحّد · spaced repetition · مشروع واحد من CP4 لـ CP9 · مراجعة كل أسبوعين · ~230–275 ساعة إجمالي.",
-      "lists": ["📌 القواعد", "Backlog", "التالي", "In Progress", "Review (DoD)", "Done"],
+      "name": "softwareEngineer Roadmap",
+      "desc": "الرود ماب المعتمد (v2) — Software Engineering & System Design. البداية: 1 فبراير 2027. 10 Checkpoints (0 → 9). القواعد: DoD موحّد · spaced repetition من أقدم Checkpoints · مشروع واحد battle-backend من CP4 لـ CP9 · مراجعة كل أسبوعين · ~190–230 ساعة صافي (+20% هامش ≈ 230–275).",
+      "lists": [
+        "📌 القواعد",
+        "Backlog",
+        "التالي",
+        "In Progress",
+        "Review (DoD)",
+        "Done"
+      ],
       "labels": [
-        {"name": "foundations", "color": "green"},
-        {"name": "networks", "color": "blue"},
-        {"name": "data", "color": "purple"},
-        {"name": "backend", "color": "orange"},
-        {"name": "architecture", "color": "yellow"},
-        {"name": "system-design", "color": "red"},
-        {"name": "devops", "color": "sky"},
-        {"name": "security", "color": "pink"},
-        {"name": "testing", "color": "lime"}
+        {
+          "name": "foundations",
+          "color": "green"
+        },
+        {
+          "name": "networks",
+          "color": "blue"
+        },
+        {
+          "name": "data",
+          "color": "purple"
+        },
+        {
+          "name": "backend",
+          "color": "orange"
+        },
+        {
+          "name": "architecture",
+          "color": "yellow"
+        },
+        {
+          "name": "system-design",
+          "color": "red"
+        },
+        {
+          "name": "devops",
+          "color": "sky"
+        },
+        {
+          "name": "security",
+          "color": "pink"
+        },
+        {
+          "name": "testing",
+          "color": "lime"
+        }
       ],
       "cards": [
         {
@@ -22,137 +56,504 @@
           "name": "📌 القواعد العامة الخمسة",
           "list": "📌 القواعد",
           "labels": [],
-          "desc": "1) DoD: أسئلة الـ Checkpoint من غير مصدر · الكود شغال · README فيه trade-offs · شرح 5 دقايق.\n2) تثبيت: جاوب كتابةً على 3 أسئلة من أقدم Checkpoints.\n3) CP4→CP9 مشروع واحد: battle-backend.\n4) مراجعة كل أسبوعين لآخر Checkpointين.\n5) الوقت: ~190–230 ساعة صافي + ~20% هامش ≈ 230–275 ساعة تراكمية.",
+          "desc": "**البداية: 1 فبراير 2027**\n\n1) DoD: أسئلة الـ Checkpoint من غير مصدر · الكود شغال · README فيه trade-offs · شرح 5 دقايق.\n2) تثبيت: جاوب كتابةً على 3 أسئلة من أقدم Checkpoints خلّصتها (مش اللي قبلها مباشرة).\n3) CP4→CP9 مشروع واحد: battle-backend (جوه repo softwareEngineer-Roadmap).\n4) مراجعة كل أسبوعين لآخر Checkpointين.\n5) الوقت: ~190–230 ساعة صافي + ~20% هامش ≈ 230–275 ساعة تراكمية.",
           "checklists": []
         },
         {
           "key": "cp0",
           "name": "CP0 · خط الأساس — Git + Linux/CLI + Debugging (60% · 10–15h)",
           "list": "Backlog",
-          "labels": ["foundations"],
+          "labels": [
+            "foundations"
+          ],
           "desc": "**ليه:** كل اللي جاي هيفترض إنك مرتاح في الـ terminal وعارف Git بجدية، وعندك منهجية debugging.\n**المصادر:** Missing Semester (MIT) — Shell & Git · Pro Git (الفصول الأولى)\n**المشروع:** bug حقيقي من المحاضرة + ملف يوثّق تطبيق المنهجية خطوة بخطوة + regression test.",
           "checklists": [
-            {"name": "الموضوعات", "items": ["Shell: navigation, pipes, grep, permissions", "Git: branching, rebase vs merge, conflicts", "Commit messages حقيقية", "منهجية Debugging: reproduce → hypothesis → bisect → logs/profiler → fix → regression test"]},
-            {"name": "المشروع", "items": ["اختار bug حقيقي من المحاضرة", "reproduce + hypotheses + bisect مكتوبين في ملف", "أصلح + ضيف regression test"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["إيه الفرق بين rebase و merge، وإمتى تستخدم كل واحد؟", "اشرح منهجية الـ debugging اللي طبقتها بالترتيب.", "إيه هو bisect، وإزاي بيساعدك تعزل مشكلة في كود كبير؟"]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الكود/الملف شغال فعليًا", "README فيه الـ trade-offs اختياراتك", "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "Shell: navigation, pipes, grep, permissions",
+                "Git: branching, rebase vs merge, conflicts",
+                "Commit messages حقيقية",
+                "منهجية Debugging: reproduce → hypothesis → bisect → logs/profiler → fix → regression test"
+              ]
+            },
+            {
+              "name": "المشروع",
+              "items": [
+                "اختار bug حقيقي من المحاضرة",
+                "reproduce + hypotheses + bisect مكتوبين في ملف",
+                "أصلح + ضيف regression test"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "إيه الفرق بين rebase و merge، وإمتى تستخدم كل واحد؟",
+                "اشرح منهجية الـ debugging اللي طبقتها بالترتيب.",
+                "إيه هو bisect، وإزاي بيساعدك تعزل مشكلة في كود كبير؟"
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الكود/الملف شغال فعليًا",
+                "README فيه الـ trade-offs اختياراتك",
+                "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         },
         {
           "key": "cp1",
           "name": "CP1 · أساسيات الحاسب + نظام التشغيل (70% · 15–20h)",
           "list": "Backlog",
-          "labels": ["foundations"],
+          "labels": [
+            "foundations"
+          ],
           "desc": "**المصادر:** CS50 (memory/architecture) · Operating Systems: Three Easy Pieces (فصول Concurrency بس)\n**المشروع (بـ Python مش Dart):** 2–3 threads counter مشترك بدون lock + مليون iteration → النتيجة غلط → ضيف threading.Lock() وقارن. (`counter += 1` مش atomic.)",
           "checklists": [
-            {"name": "الموضوعات", "items": ["CPU / RAM / ليه الكاش مهم", "Process مقابل Thread", "Concurrency: race condition, deadlock, lock/mutex", "Memory: stack vs heap, garbage collection"]},
-            {"name": "المشروع", "items": ["سكربت Python: 2–3 threads + counter بدون lock", "شغّل مليوم iteration ووثّق النتيجة الغلط", "ضيف threading.Lock() وقارن", "اكتب ليه النتيجة كانت غلط رغم إن += عملية بسيطة"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["إيه الفرق بين process و thread؟", "إيه الـ race condition، وليه حصل في التمرين حتى مع += 1؟", "ليه الـ stack أسرع من الـ heap؟", "إيه اللي بيحصل في memory leak وإزاي بتلاحظه؟"]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الكود شغال فعليًا", "README فيه الـ trade-offs", "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "CPU / RAM / ليه الكاش مهم",
+                "Process مقابل Thread",
+                "Concurrency: race condition, deadlock, lock/mutex",
+                "Memory: stack vs heap, garbage collection"
+              ]
+            },
+            {
+              "name": "المشروع",
+              "items": [
+                "سكربت Python: 2–3 threads + counter بدون lock",
+                "شغّل مليوم iteration ووثّق النتيجة الغلط",
+                "ضيف threading.Lock() وقارن",
+                "اكتب ليه النتيجة كانت غلط رغم إن += عملية بسيطة"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "إيه الفرق بين process و thread؟",
+                "إيه الـ race condition، وليه حصل في التمرين حتى مع += 1؟",
+                "ليه الـ stack أسرع من الـ heap؟",
+                "إيه اللي بيحصل في memory leak وإزاي بتلاحظه؟"
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الكود شغال فعليًا",
+                "README فيه الـ trade-offs",
+                "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         },
         {
           "key": "cp2",
           "name": "CP2 · الشبكات — Networking (75% · 15h)",
           "list": "Backlog",
-          "labels": ["networks"],
+          "labels": [
+            "networks"
+          ],
           "desc": "**المصادر:** High Performance Browser Networking (HTTP & TLS) · MDN (CORS, DNS)\n**المشروع:** WebSocket echo server + client بـ Dart (dart:io) + curl -v لتتبع TLS handshake والـ headers الفعلية.",
           "checklists": [
-            {"name": "الموضوعات", "items": ["HTTP request lifecycle: headers, status codes, caching", "DNS: الدومين → IP", "TLS handshake", "CORS وليه المتصفح بيرفض requests", "REST مقابل gRPC", "WebSockets: handshake + framing", "SSE / long-polling كحلول وسط"]},
-            {"name": "المشروع", "items": ["WebSocket echo server + client بـ Dart", "curl -v على موقع + تتبع TLS و headers", "وثّق الـ handshake بعينك"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["اشرح TCP 3-way handshake.", "إزاي الدومين بيتحول لـ IP من لحظة كتابته في المتصفح؟", "ليه المتصفح بيرفض request بسبب CORS، وإزاي بتحله من السيرفر؟", "إمتى تختار SSE على WebSocket كامل؟"]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الكود شغال فعليًا", "README فيه الـ trade-offs", "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "HTTP request lifecycle: headers, status codes, caching",
+                "DNS: الدومين → IP",
+                "TLS handshake",
+                "CORS وليه المتصفح بيرفض requests",
+                "REST مقابل gRPC",
+                "WebSockets: handshake + framing",
+                "SSE / long-polling كحلول وسط"
+              ]
+            },
+            {
+              "name": "المشروع",
+              "items": [
+                "WebSocket echo server + client بـ Dart",
+                "curl -v على موقع + تتبع TLS و headers",
+                "وثّق الـ handshake بعينك"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "اشرح TCP 3-way handshake.",
+                "إزاي الدومين بيتحول لـ IP من لحظة كتابته في المتصفح؟",
+                "ليه المتصفح بيرفض request بسبب CORS، وإزاي بتحله من السيرفر؟",
+                "إمتى تختار SSE على WebSocket كامل؟"
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الكود شغال فعليًا",
+                "README فيه الـ trade-offs",
+                "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         },
         {
           "key": "cp3",
           "name": "CP3 · قواعد البيانات بعمق (80% · 20h)",
           "list": "Backlog",
-          "labels": ["data"],
+          "labels": [
+            "data"
+          ],
           "desc": "**المصادر:** Use The Index, Luke · CMU Database Systems (Andy Pavlo) — محاضرات مختارة\n**المشروع:** query بطيء من Hotel DB/المحاضرة → EXPLAIN ANALYZE → لاقي N+1 → ضيف index (فردي/composite) → قارن الأداء قبل/بعد.",
           "checklists": [
-            {"name": "الموضوعات", "items": ["Relational model + normalization", "B-tree index وليه أسرع", "ACID + isolation levels", "CAP (و PACELC — 'اختار 2 من 3' فهم شائع وغلط جزئيًا)", "N+1 query problem", "Connection pooling", "Composite indexes وترتيب الأعمدة", "قراءة query plan"]},
-            {"name": "المشروع", "items": ["ختار query بطيء حقيقي", "EXPLAIN ANALYZE قبل", "لاقي N+1 لو موجود", "ضيف index مناسب", "قارن الأداء بعد + وثّق الأرقام"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["ليه B-tree index بيخلي البحث O(log n)؟", "إيه هو N+1 problem، وإزاي تكتشفه؟", "اشرح الفرق بين CAP و PACELC بجملتين.", "إمتى ترتيب الأعمدة في composite index بيفرق؟"]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الـ query شغالة وبنتائج قبل/بعد", "README فيه الـ trade-offs", "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "Relational model + normalization",
+                "B-tree index وليه أسرع",
+                "ACID + isolation levels",
+                "CAP (و PACELC — 'اختار 2 من 3' فهم شائع وغلط جزئيًا)",
+                "N+1 query problem",
+                "Connection pooling",
+                "Composite indexes وترتيب الأعمدة",
+                "قراءة query plan"
+              ]
+            },
+            {
+              "name": "المشروع",
+              "items": [
+                "ختار query بطيء حقيقي",
+                "EXPLAIN ANALYZE قبل",
+                "لاقي N+1 لو موجود",
+                "ضيف index مناسب",
+                "قارن الأداء بعد + وثّق الأرقام"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "ليه B-tree index بيخلي البحث O(log n)؟",
+                "إيه هو N+1 problem، وإزاي تكتشفه؟",
+                "اشرح الفرق بين CAP و PACELC بجملتين.",
+                "إمتى ترتيب الأعمدة في composite index بيفرق؟"
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الـ query شغالة وبنتائج قبل/بعد",
+                "README فيه الـ trade-offs",
+                "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         },
         {
           "key": "cp4",
           "name": "CP4 · Backend من الصفر — بداية battle-backend (85% · 30–40h)",
           "list": "Backlog",
-          "labels": ["backend"],
-          "desc": "**المصادر:** Full Stack Open (backend) · FastAPI tutorial · OpenAPI spec\n**المشروع:** auth + leaderboard + endpoint ضربة (idempotent) بـ Node/Express أو FastAPI مع Postgres مباشرة — أول commit في repo battle-backend.\n**Security hygiene من هنا:** parameterized queries، validation، ممنوع secrets في الكود، test واحد لكل endpoint.",
+          "labels": [
+            "backend"
+          ],
+          "desc": "**المصادر:** Full Stack Open (backend) · FastAPI tutorial · OpenAPI spec\n**المشروع:** auth + leaderboard + endpoint ضربة (idempotent) بـ Node/Express أو FastAPI مع Postgres مباشرة — أول commit في فولدر battle-backend جوه repo softwareEngineer-Roadmap.\n**Security hygiene من هنا:** parameterized queries، validation، ممنوع secrets في الكود، test واحد لكل endpoint.",
           "checklists": [
-            {"name": "الموضوعات", "items": ["REST API: routing, controllers, middleware", "JWT auth + password hashing + refresh token rotation", "نسخة مصغّرة من RLS بإيدك", "API design: idempotency keys, pagination, versioning, error format, rate limiting, OpenAPI", "Transactions في الكود", "test واحد لكل endpoint"]},
-            {"name": "المشروع (battle-backend)", "items": ["git init + README + .gitignore", "Auth: register/login + hashing", "JWT + refresh rotation", "Leaderboard endpoint", "ضربة idempotent (idempotency key)", "Mini-RLS (ownership checks)", "Transactions + tests لكل endpoint", "OpenAPI + pagination + error format"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["اشرح JWT auth كاملة من login لحد قبول الـ request.", "إيه هو idempotency key، وليه محتاجه لضربة في الباتل؟", "إزاي عملت نسخة مصغرة من RLS بإيدك؟", "إيه الفرق بين pagination بالـ offset وبالـ cursor؟"]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الـ API شغال فعليًا", "README فيه الـ trade-offs", "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "REST API: routing, controllers, middleware",
+                "JWT auth + password hashing + refresh token rotation",
+                "نسخة مصغّرة من RLS بإيدك",
+                "API design: idempotency keys, pagination, versioning, error format, rate limiting, OpenAPI",
+                "Transactions في الكود",
+                "test واحد لكل endpoint"
+              ]
+            },
+            {
+              "name": "المشروع (battle-backend)",
+              "items": [
+                "git init + README + .gitignore",
+                "Auth: register/login + hashing",
+                "JWT + refresh rotation",
+                "Leaderboard endpoint",
+                "ضربة idempotent (idempotency key)",
+                "Mini-RLS (ownership checks)",
+                "Transactions + tests لكل endpoint",
+                "OpenAPI + pagination + error format"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "اشرح JWT auth كاملة من login لحد قبول الـ request.",
+                "إيه هو idempotency key، وليه محتاجه لضربة في الباتل؟",
+                "إزاي عملت نسخة مصغرة من RLS بإيدك؟",
+                "إيه الفرق بين pagination بالـ offset وبالـ cursor؟"
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الـ API شغال فعليًا",
+                "README فيه الـ trade-offs",
+                "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         },
         {
           "key": "cp5",
           "name": "CP5 · Architecture & Design Patterns (75% · 15–20h)",
           "list": "Backlog",
-          "labels": ["architecture"],
+          "labels": [
+            "architecture"
+          ],
           "desc": "**المصادر:** refactoring.guru · Head First Design Patterns\n**المشروع:** Refactor لكود قديم (Quill) بـ 2–3 patterns + سؤال إلزامي: إيه اللي سبته من غير pattern عمدًا، وليه؟",
           "checklists": [
-            {"name": "الموضوعات", "items": ["SOLID بأمثلة عامة", "Factory, Observer, Strategy", "coupling / cohesion", "Dependency Injection (المفهوم العام)", "hexagonal / ports-adapters", "event-driven basics", "monolith vs microservices", "إمتى ترفض abstraction (YAGNI)"]},
-            {"name": "المشروع", "items": ["اختار كود قديم فيه تكرار/تعقيد", "Refactor بـ 2–3 patterns", "سؤال إلزامي: إيه اللي سيبتُه بدون pattern وليه؟", "README بجملتين لكل pattern: أي مشكلة فعلية حلها"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["اشرح كل حرف من SOLID بمثال عام.", "إيه الفرق بين coupling و cohesion؟", "إمتى ترفض تعمل abstraction حتى لو ممكن؟"]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الكود شغال فعليًا", "README فيه الـ trade-offs", "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "SOLID بأمثلة عامة",
+                "Factory, Observer, Strategy",
+                "coupling / cohesion",
+                "Dependency Injection (المفهوم العام)",
+                "hexagonal / ports-adapters",
+                "event-driven basics",
+                "monolith vs microservices",
+                "إمتى ترفض abstraction (YAGNI)"
+              ]
+            },
+            {
+              "name": "المشروع",
+              "items": [
+                "اختار كود قديم فيه تكرار/تعقيد",
+                "Refactor بـ 2–3 patterns",
+                "سؤال إلزامي: إيه اللي سيبتُه بدون pattern وليه؟",
+                "README بجملتين لكل pattern: أي مشكلة فعلية حلها"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "اشرح كل حرف من SOLID بمثال عام.",
+                "إيه الفرق بين coupling و cohesion؟",
+                "إمتى ترفض تعمل abstraction حتى لو ممكن؟"
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الكود شغال فعليًا",
+                "README فيه الـ trade-offs",
+                "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         },
         {
           "key": "cp6",
           "name": "CP6 · System Design + Reliability & Observability — القمة (40–50h)",
           "list": "Backlog",
-          "labels": ["system-design"],
+          "labels": [
+            "system-design"
+          ],
           "desc": "**Depth:** مش % — تصميم نظام متوسط + شرح trade-offs بثقة + mock review مسجّل.\n**المصادر:** System Design Interview (Alex Xu) · ByteByteGo · Designing Data-Intensive Applications\n**المشروع:** design doc لتوسيع Real-time Battle بحسابات فعلية (مثال 10,000 concurrent match): QPS، storage، idempotency للـ reconnect + تسجيل شرح صوتي كـ mock review.",
           "checklists": [
-            {"name": "الموضوعات", "items": ["Scalability: vertical / horizontal", "Load balancing", "Caching: CDN, Redis, invalidation", "DB scaling: replication / sharding", "Message queues: Kafka / RabbitMQ", "Capacity estimation: QPS, latency, storage + تعريف دقيق لـ 100k", "Reliability: idempotency, retries + exponential backoff, timeouts, circuit breaker, graceful degradation, event ordering, at-least-once vs exactly-once", "Observability: logging / metrics / tracing"]},
-            {"name": "المشروع (Design Doc)", "items": ["حدد الرقم بالظبط (10,000 concurrent match)", "احسب QPS + storage (back-of-envelope)", "Caching + replication/sharding + load balancing", "Message queue للـ matchmaking", "حل idempotency: ضربة متتحسبش مرتين بعد reconnect", "سجّل شرح صوتي كـ mock review"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["اشرح CAP/PACELC بمثال trade-off حقيقي من المحاضرة.", "إزاي تضمن إن ضربة في الباتل متتحسبش مرتين لو حصل reconnect؟", "احسب back-of-envelope: 10,000 match متزامن → كام request/ثانية؟", "إمتى تحتاج circuit breaker، وإيه اللي بيحصل لو مش موجود؟"]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الـ design doc فيه حسابات فعلية", "README/الـ doc فيه الـ trade-offs", "قدرت تشرحه في 5 دقايق + mock review مسجّل", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "Scalability: vertical / horizontal",
+                "Load balancing",
+                "Caching: CDN, Redis, invalidation",
+                "DB scaling: replication / sharding",
+                "Message queues: Kafka / RabbitMQ",
+                "Capacity estimation: QPS, latency, storage + تعريف دقيق لـ 100k",
+                "Reliability: idempotency, retries + exponential backoff, timeouts, circuit breaker, graceful degradation, event ordering, at-least-once vs exactly-once",
+                "Observability: logging / metrics / tracing"
+              ]
+            },
+            {
+              "name": "المشروع (Design Doc)",
+              "items": [
+                "حدد الرقم بالظبط (10,000 concurrent match)",
+                "احسب QPS + storage (back-of-envelope)",
+                "Caching + replication/sharding + load balancing",
+                "Message queue للـ matchmaking",
+                "حل idempotency: ضربة متتحسبش مرتين بعد reconnect",
+                "سجّل شرح صوتي كـ mock review"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "اشرح CAP/PACELC بمثال trade-off حقيقي من المحاضرة.",
+                "إزاي تضمن إن ضربة في الباتل متتحسبش مرتين لو حصل reconnect؟",
+                "احسب back-of-envelope: 10,000 match متزامن → كام request/ثانية؟",
+                "إمتى تحتاج circuit breaker، وإيه اللي بيحصل لو مش موجود؟"
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الـ design doc فيه حسابات فعلية",
+                "README/الـ doc فيه الـ trade-offs",
+                "قدرت تشرحه في 5 دقايق + mock review مسجّل",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         },
         {
           "key": "cp7",
           "name": "CP7 · DevOps & Infra أساسيات (60% · 15h)",
           "list": "Backlog",
-          "labels": ["devops"],
-          "desc": "**المصادر:** Docker Get Started · GitHub Actions docs\n**المشروع:** battle-backend في Docker + GitHub Actions (اختبارات CP4 أو lint/build/smoke) + deploy فعلي على VPS/Fly/Render.",
+          "labels": [
+            "devops"
+          ],
+          "desc": "**المصادر:** Docker Get Started · GitHub Actions docs\n**المشروع:** battle-backend في Docker + GitHub Actions (اختبارات CP4 أو lint/build/smoke) + deploy فعلي على Fly.io أو Render (رابط شغال).",
           "checklists": [
-            {"name": "الموضوعات", "items": ["Docker: container مقابل VM", "Dockerfile", "CI/CD: GitHub Actions", "نشر فعلي"]},
-            {"name": "المشروع", "items": ["Dockerfile + docker-compose (app + Postgres)", "GitHub Actions workflow لكل push", "Deploy فعلي — رابط شغال"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["إيه الفرق بين container و VM؟", "إيه اللي الـ Dockerfile بيعمله بالظبط؟"]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الـ container + الـ pipeline شغالين فعلًا", "README فيه الـ trade-offs", "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "Docker: container مقابل VM",
+                "Dockerfile",
+                "CI/CD: GitHub Actions",
+                "نشر فعلي"
+              ]
+            },
+            {
+              "name": "المشروع",
+              "items": [
+                "Dockerfile + docker-compose (app + Postgres)",
+                "GitHub Actions workflow لكل push",
+                "Deploy فعلي على Fly.io أو Render — رابط شغال"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "إيه الفرق بين container و VM؟",
+                "إيه اللي الـ Dockerfile بيعمله بالظبط؟"
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الـ container + الـ pipeline شغالين فعلًا",
+                "README فيه الـ trade-offs",
+                "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         },
         {
           "key": "cp8",
           "name": "CP8 · Security أساسيات (65% · 15h)",
           "list": "Backlog",
-          "labels": ["security"],
+          "labels": [
+            "security"
+          ],
           "desc": "**المصادر:** OWASP Top 10 · PortSwigger Web Security Academy\n**المشروع:** في battle-backend: endpoint فيه IDOR مقصود → جرّبها → صلّحها بالتحقق من الـ ownership.",
           "checklists": [
-            {"name": "الموضوعات", "items": ["Authentication مقابل Authorization", "Password hashing", "IDOR / Broken Access Control (رقم 1 في OWASP)", "SQL injection / XSS / CSRF", "Rate limiting ضد brute force", "Secrets management", "HTTPS / TLS"]},
-            {"name": "المشروع", "items": ["اعمل IDOR مقصود في battle-backend", "استغلها بنفسك (يوصل لداتا يوزر تاني)", "صلّحها بownership check + test"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["إيه IDOR، وإزاي يحصل في نظام زي المحاضرة لو الـ access control غلط؟", "إيه الفرق بين Authentication و Authorization؟", "إزاي تمنع brute force على endpoint الـ login؟"]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الثغرة اتعملت واتصلحت فعليًا", "README فيه الـ trade-offs", "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "Authentication مقابل Authorization",
+                "Password hashing",
+                "IDOR / Broken Access Control (رقم 1 في OWASP)",
+                "SQL injection / XSS / CSRF",
+                "Rate limiting ضد brute force",
+                "Secrets management",
+                "HTTPS / TLS"
+              ]
+            },
+            {
+              "name": "المشروع",
+              "items": [
+                "اعمل IDOR مقصود في battle-backend",
+                "استغلها بنفسك (يوصل لداتا يوزر تاني)",
+                "صلّحها بownership check + test"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "إيه IDOR، وإزاي يحصل في نظام زي المحاضرة لو الـ access control غلط؟",
+                "إيه الفرق بين Authentication و Authorization؟",
+                "إزاي تمنع brute force على endpoint الـ login؟"
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الثغرة اتعملت واتصلحت فعليًا",
+                "README فيه الـ trade-offs",
+                "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         },
         {
           "key": "cp9",
           "name": "CP9 · Testing & Debugging (70% · 15–20h)",
           "list": "Backlog",
-          "labels": ["testing"],
+          "labels": [
+            "testing"
+          ],
           "desc": "**المصادر:** Martin Fowler — test pyramid · Flutter/Dart testing docs\n**المشروع:** test suite معنوي لـ battle-backend (مش 100% coverage) + bug متعمد → منهجية debugging → إصلاح + regression test.",
           "checklists": [
-            {"name": "الموضوعات", "items": ["Test pyramid: unit / integration / e2e", "Mock vs stub", "TDD أساسيات", "Debugging & Profiling متقدم"]},
-            {"name": "المشروع", "items": ["test suite معنوي لـ battle-backend", "أدخل bug متعمد", "طبّق منهجية الـ debugging + سجّل الخطوات", "أصلح + regression test"]},
-            {"name": "أسئلة الـ Checkpoint", "items": ["ليه test pyramid شكله هرم؟", "إيه الفرق بين mock و stub؟", "اشرح خطوات الـ debugging اللي طبقتها على الـ bug المتعمد."]},
-            {"name": "DoD", "items": ["جاوبت الأسئلة من غير الرجوع للمصدر", "الـ tests شغالة + الـ bug اتصلح", "README فيه الـ trade-offs", "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)", "تثبيت: 3 أسئلة من أقدم Checkpoints"]}
+            {
+              "name": "الموضوعات",
+              "items": [
+                "Test pyramid: unit / integration / e2e",
+                "Mock vs stub",
+                "TDD أساسيات",
+                "Debugging & Profiling متقدم"
+              ]
+            },
+            {
+              "name": "المشروع",
+              "items": [
+                "test suite معنوي لـ battle-backend",
+                "أدخل bug متعمد",
+                "طبّق منهجية الـ debugging + سجّل الخطوات",
+                "أصلح + regression test"
+              ]
+            },
+            {
+              "name": "أسئلة الـ Checkpoint",
+              "items": [
+                "ليه test pyramid شكله هرم؟",
+                "إيه الفرق بين mock و stub؟",
+                "اشرح خطوات الـ debugging اللي طبقتها على الـ bug المتعمد."
+              ]
+            },
+            {
+              "name": "DoD",
+              "items": [
+                "جاوبت الأسئلة من غير الرجوع للمصدر",
+                "الـ tests شغالة + الـ bug اتصلح",
+                "README فيه الـ trade-offs",
+                "قدرت تشرحه في 5 دقايق (أو سجلت نفسك)",
+                "تثبيت: 3 أسئلة من أقدم Checkpoints"
+              ]
+            }
           ]
         }
       ]
@@ -161,29 +562,177 @@
       "key": "project",
       "name": "battle-backend · المشروع",
       "desc": "المشروع الواحد اللي بيكبر من CP4 لـ CP9: auth + leaderboard + ضربة idempotent → Docker + CI + deploy → security → tests.",
-      "lists": ["Backlog", "التالي", "In Progress", "Review", "Done"],
+      "lists": [
+        "Backlog",
+        "التالي",
+        "In Progress",
+        "Review",
+        "Done"
+      ],
       "labels": [
-        {"name": "setup", "color": "green"},
-        {"name": "backend", "color": "orange"},
-        {"name": "devops", "color": "sky"},
-        {"name": "security", "color": "pink"},
-        {"name": "testing", "color": "lime"}
+        {
+          "name": "setup",
+          "color": "green"
+        },
+        {
+          "name": "backend",
+          "color": "orange"
+        },
+        {
+          "name": "devops",
+          "color": "sky"
+        },
+        {
+          "name": "security",
+          "color": "pink"
+        },
+        {
+          "name": "testing",
+          "color": "lime"
+        }
       ],
       "cards": [
-        {"key": "setup", "name": "Setup · git init + README + .gitignore + GitHub repo", "list": "التالي", "labels": ["setup"], "desc": "المجلد: ~/battle-backend — يتم ربطه بـ GitHub repo بعدين.", "checklists": []},
-        {"key": "cp4-auth", "name": "CP4.1 · Auth: register/login + hashing + JWT + refresh rotation", "list": "Backlog", "labels": ["backend"], "desc": "Done = endpoints شغالة + tests + validation.", "checklists": []},
-        {"key": "cp4-leaderboard", "name": "CP4.2 · Leaderboard endpoint", "list": "Backlog", "labels": ["backend"], "desc": "Done = endpoint + pagination + test.", "checklists": []},
-        {"key": "cp4-hit", "name": "CP4.3 · ضربة idempotent (idempotency key)", "list": "Backlog", "labels": ["backend"], "desc": "Done = نفس الـ key مرتين = نتيجة واحدة + test.", "checklists": []},
-        {"key": "cp4-rls", "name": "CP4.4 · Mini-RLS (ownership checks)", "list": "Backlog", "labels": ["backend"], "desc": "Done = يوزر ميشوفش/يعدلش داتا يوزر تاني + test.", "checklists": []},
-        {"key": "cp4-api", "name": "CP4.5 · API design: pagination + versioning + error format + rate limit + OpenAPI", "list": "Backlog", "labels": ["backend"], "desc": "", "checklists": []},
-        {"key": "cp4-tx-tests", "name": "CP4.6 · Transactions + test واحد لكل endpoint", "list": "Backlog", "labels": ["backend", "testing"], "desc": "Done = tests خضراء محليًا.", "checklists": []},
-        {"key": "cp5-refactor", "name": "CP5 · Refactor pass (2–3 patterns + إيه اللي سيبتُه)", "list": "Backlog", "labels": ["backend"], "desc": "في Quill أو في battle-backend — مع README بالـ trade-offs.", "checklists": []},
-        {"key": "cp7-docker", "name": "CP7.1 · Dockerfile + docker-compose (app + Postgres)", "list": "Backlog", "labels": ["devops"], "desc": "", "checklists": []},
-        {"key": "cp7-ci", "name": "CP7.2 · GitHub Actions CI (tests/smoke) لكل push", "list": "Backlog", "labels": ["devops"], "desc": "لازم يكون فيه tests من CP4.", "checklists": []},
-        {"key": "cp7-deploy", "name": "CP7.3 · Deploy فعلي (VPS/Fly/Render) + رابط شغال", "list": "Backlog", "labels": ["devops"], "desc": "", "checklists": []},
-        {"key": "cp8-idor", "name": "CP8.1 · IDOR مقصود → استغلال → إصلاح + regression test", "list": "Backlog", "labels": ["security"], "desc": "", "checklists": []},
-        {"key": "cp9-suite", "name": "CP9.1 · Test suite معنوي (unit / integration / e2e)", "list": "Backlog", "labels": ["testing"], "desc": "", "checklists": []},
-        {"key": "cp9-bug", "name": "CP9.2 · Bug متعمد + debugging log + regression test", "list": "Backlog", "labels": ["testing"], "desc": "", "checklists": []}
+        {
+          "key": "setup",
+          "name": "Setup · git init + README + .gitignore + GitHub repo",
+          "list": "التالي",
+          "labels": [
+            "setup"
+          ],
+          "desc": "المجلد: ~/battle-backend — يتم ربطه بـ GitHub repo بعدين.",
+          "checklists": []
+        },
+        {
+          "key": "cp4-auth",
+          "name": "CP4.1 · Auth: register/login + hashing + JWT + refresh rotation",
+          "list": "Backlog",
+          "labels": [
+            "backend"
+          ],
+          "desc": "Done = endpoints شغالة + tests + validation.",
+          "checklists": []
+        },
+        {
+          "key": "cp4-leaderboard",
+          "name": "CP4.2 · Leaderboard endpoint",
+          "list": "Backlog",
+          "labels": [
+            "backend"
+          ],
+          "desc": "Done = endpoint + pagination + test.",
+          "checklists": []
+        },
+        {
+          "key": "cp4-hit",
+          "name": "CP4.3 · ضربة idempotent (idempotency key)",
+          "list": "Backlog",
+          "labels": [
+            "backend"
+          ],
+          "desc": "Done = نفس الـ key مرتين = نتيجة واحدة + test.",
+          "checklists": []
+        },
+        {
+          "key": "cp4-rls",
+          "name": "CP4.4 · Mini-RLS (ownership checks)",
+          "list": "Backlog",
+          "labels": [
+            "backend"
+          ],
+          "desc": "Done = يوزر ميشوفش/يعدلش داتا يوزر تاني + test.",
+          "checklists": []
+        },
+        {
+          "key": "cp4-api",
+          "name": "CP4.5 · API design: pagination + versioning + error format + rate limit + OpenAPI",
+          "list": "Backlog",
+          "labels": [
+            "backend"
+          ],
+          "desc": "",
+          "checklists": []
+        },
+        {
+          "key": "cp4-tx-tests",
+          "name": "CP4.6 · Transactions + test واحد لكل endpoint",
+          "list": "Backlog",
+          "labels": [
+            "backend",
+            "testing"
+          ],
+          "desc": "Done = tests خضراء محليًا.",
+          "checklists": []
+        },
+        {
+          "key": "cp5-refactor",
+          "name": "CP5 · Refactor pass (2–3 patterns + إيه اللي سيبتُه)",
+          "list": "Backlog",
+          "labels": [
+            "backend"
+          ],
+          "desc": "في Quill أو في battle-backend — مع README بالـ trade-offs.",
+          "checklists": []
+        },
+        {
+          "key": "cp7-docker",
+          "name": "CP7.1 · Dockerfile + docker-compose (app + Postgres)",
+          "list": "Backlog",
+          "labels": [
+            "devops"
+          ],
+          "desc": "",
+          "checklists": []
+        },
+        {
+          "key": "cp7-ci",
+          "name": "CP7.2 · GitHub Actions CI (tests/smoke) لكل push",
+          "list": "Backlog",
+          "labels": [
+            "devops"
+          ],
+          "desc": "لازم يكون فيه tests من CP4.",
+          "checklists": []
+        },
+        {
+          "key": "cp7-deploy",
+          "name": "CP7.3 · Deploy فعلي (Fly.io / Render) + رابط شغال",
+          "list": "Backlog",
+          "labels": [
+            "devops"
+          ],
+          "desc": "",
+          "checklists": []
+        },
+        {
+          "key": "cp8-idor",
+          "name": "CP8.1 · IDOR مقصود → استغلال → إصلاح + regression test",
+          "list": "Backlog",
+          "labels": [
+            "security"
+          ],
+          "desc": "",
+          "checklists": []
+        },
+        {
+          "key": "cp9-suite",
+          "name": "CP9.1 · Test suite معنوي (unit / integration / e2e)",
+          "list": "Backlog",
+          "labels": [
+            "testing"
+          ],
+          "desc": "",
+          "checklists": []
+        },
+        {
+          "key": "cp9-bug",
+          "name": "CP9.2 · Bug متعمد + debugging log + regression test",
+          "list": "Backlog",
+          "labels": [
+            "testing"
+          ],
+          "desc": "",
+          "checklists": []
+        }
       ]
     }
   ]
