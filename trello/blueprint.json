@@ -3,7 +3,7 @@
     {
       "key": "roadmap",
       "name": "Arcanum",
-      "desc": "الرود ماب المعتمد (v2) — Software Engineering & System Design. البداية: 1 فبراير 2027. 10 Checkpoints (0 → 9). القواعد: DoD موحّد · spaced repetition من أقدم Checkpoints · مشروع واحد Arcanum 1 من CP4 لـ CP9 · مراجعة كل أسبوعين · ~190–230 ساعة صافي (+20% هامش ≈ 230–275).",
+      "desc": "Arcanum — الرود ماب المعتمد (v2) — Software Engineering & System Design. البداية: 1 فبراير 2027. 10 Checkpoints (0 → 9). القواعد: DoD موحّد · spaced repetition من أقدم Checkpoints · مشروع واحد Arcanum 1 من CP4 لـ CP9 · مراجعة كل أسبوعين · ~190–230 ساعة صافي (+20% هامش ≈ 230–275).",
       "lists": [
         "📌 القواعد",
         "Backlog",
@@ -56,7 +56,7 @@
           "name": "📌 القواعد العامة الخمسة",
           "list": "📌 القواعد",
           "labels": [],
-          "desc": "**البداية: 1 فبراير 2027**\n\n1) DoD: أسئلة الـ Checkpoint من غير مصدر · الكود شغال · README فيه trade-offs · شرح 5 دقايق.\n2) تثبيت: جاوب كتابةً على 3 أسئلة من أقدم Checkpoints خلّصتها (مش اللي قبلها مباشرة).\n3) CP4→CP9 مشروع واحد: Arcanum 1 (جوه repo Arcanum).\n4) مراجعة كل أسبوعين لآخر Checkpointين.\n5) الوقت: ~190–230 ساعة صافي + ~20% هامش ≈ 230–275 ساعة تراكمية.",
+          "desc": "**البداية: 1 فبراير 2027**\n\n1) DoD: أسئلة الـ Checkpoint من غير مصدر · الكود شغال · README فيه trade-offs · شرح 5 دقايق.\n2) تثبيت: جاوب كتابةً على 3 أسئلة من أقدم Checkpoints خلّصتها (مش اللي قبلها مباشرة).\n3) CP4→CP9 مشروع واحد: Arcanum 1 (جوه repo Arcanum).\n4) مراجعة كل أسبوعين لآخر Checkpointين.\n5) الوقت: ~190–230 ساعة صافي + ~20% هامش ≈ 230–275 ساعة تراكمية.\n\nRepo: https://github.com/abdon2006/Arcanum",
           "checklists": []
         },
         {
@@ -561,7 +561,7 @@
     {
       "key": "project",
       "name": "Arcanum 1",
-      "desc": "المشروع الواحد اللي بيكبر من CP4 لـ CP9: auth + leaderboard + ضربة idempotent → Docker + CI + deploy → security → tests.",
+      "desc": "Arcanum 1 — المشروع الواحد اللي بيكبر من CP4 لـ CP9 (جوه repo Arcanum): auth + leaderboard + ضربة idempotent → Docker + CI + deploy → security → tests. البداية: 1 فبراير 2027.",
       "lists": [
         "Backlog",
         "التالي",
@@ -599,7 +599,7 @@
           "labels": [
             "setup"
           ],
-          "desc": "المجلد: ~/Arcanum 1 — يتم ربطه بـ GitHub repo بعدين.",
+          "desc": "المجلد: ~/Arcanum — متوصل بـ https://github.com/abdon2006/Arcanum",
           "checklists": []
         },
         {
